@@ -1,6 +1,6 @@
 # Tendência nas maiores, execução simulada · TENDENCIA_MAIORES_AO_VIVO_V1
 
-Última rodada: **52** em 2026-11-29T07:11:25.985Z (dia decidido 2026-11-28, negociou, atraso de 7.2 h). Protocolo: `docs/PROTOCOLO_TENDENCIA_AO_VIVO.md`. Simulação com dados públicos; não há ordem real nem conta. Sem veredito de retorno: o objetivo é medir fill, custo e atraso.
+Última rodada: **53** em 2026-11-30T07:59:58.086Z (dia decidido 2026-11-29, negociou, atraso de 8.0 h). Protocolo: `docs/PROTOCOLO_TENDENCIA_AO_VIVO.md`. Simulação com dados públicos; não há ordem real nem conta. Sem veredito de retorno: o objetivo é medir fill, custo e atraso.
 
 Membros do universo (5 maiores por volume): BTCUSDT, ETHUSDT, SOLUSDT, XRPUSDT, ZECUSDT.
 
@@ -8,7 +8,7 @@ Membros do universo (5 maiores por volume): BTCUSDT, ETHUSDT, SOLUSDT, XRPUSDT, 
 |---|---|---|---|---|---|
 | SMA100 | 9535.43 | -4.65% | -5.51% | 0.59 | caixa |
 | DONCHIAN_55_20 | 9765.41 | -2.35% | -2.77% | 1.00 | caixa |
-| BENCH_5_MAIORES | 8607.76 | -13.92% | -14.65% | 0.38 | BTCUSDT 0.011031, ETHUSDT 0.39780, SOLUSDT 9.2714, XRPUSDT 697.29, ZECUSDT 0.91124 |
+| BENCH_5_MAIORES | 8668.40 | -13.32% | -14.05% | 0.38 | BTCUSDT 0.011031, ETHUSDT 0.39780, SOLUSDT 9.2714, XRPUSDT 697.29, ZECUSDT 0.86733 |
 
 ## Custo e atraso medidos (todas as ordens simuladas)
 
@@ -18,6 +18,6 @@ Referência da pesquisa: 15 bps por lado (taxa e slippage), com decisão e preç
 |---|---|---|---|---|---|---|
 | SMA100 | 65 | 10.0 | 0.2 | -47.3 | -37.1 | 0 |
 | DONCHIAN_55_20 | 32 | 10.0 | 0.2 | -32.6 | -22.4 | 0 |
-| BENCH_5_MAIORES | 131 | 10.0 | 0.2 | -82.2 | -72.0 | 0 |
+| BENCH_5_MAIORES | 132 | 10.0 | 0.2 | -82.3 | -72.1 | 0 |
 
-Dias decididos: 51; dias perdidos por falta de rodada: 0; rodadas: 52.
+Dias decididos: 52; dias perdidos por falta de rodada: 0; rodadas: 53.
