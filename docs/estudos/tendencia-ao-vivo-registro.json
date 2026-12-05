@@ -10971,6 +10971,170 @@
    },
    "prevHash": "0e0534db6f432bc15fee01e3d588d363732e7242ae1b1644ad2a5c6485d25dd0",
    "hash": "29947885f35db59d6bc2a76b117f91f9ddd6368e5d7099198556d13e0880c4f4"
+  },
+  {
+   "n": 57,
+   "runAt": "2026-12-05T07:31:43.854Z",
+   "decisionDay": "2026-12-04",
+   "decided": true,
+   "delaySeconds": 27104,
+   "missedDays": 0,
+   "members": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "XRPUSDT",
+    "ZECUSDT"
+   ],
+   "dataSha256": "aa169f30fe28a6bb0da5cae0108be0fe28621acf3eee3501f2b0265fdc13b802",
+   "accounts": {
+    "SMA100": {
+     "targetWeights": {
+      "BTCUSDT": 0,
+      "ETHUSDT": 0,
+      "SOLUSDT": 0,
+      "ZECUSDT": 0,
+      "XRPUSDT": 0
+     },
+     "signals": {
+      "BTCUSDT": 0,
+      "ETHUSDT": 0,
+      "SOLUSDT": 0,
+      "ZECUSDT": 0,
+      "XRPUSDT": 0
+     },
+     "scale": 0.6031006909562061,
+     "orders": [],
+     "skipped": [],
+     "cash": 9535.434355325711,
+     "positions": {},
+     "equityBefore": 9535.434355325711,
+     "equity": 9535.434355325711,
+     "peak": 10091.08785360541,
+     "drawdown": 0.055063785623585715,
+     "halted": false
+    },
+    "DONCHIAN_55_20": {
+     "targetWeights": {
+      "BTCUSDT": 0,
+      "ETHUSDT": 0,
+      "SOLUSDT": 0,
+      "ZECUSDT": 0,
+      "XRPUSDT": 0
+     },
+     "signals": {
+      "BTCUSDT": 0,
+      "ETHUSDT": 0,
+      "SOLUSDT": 0,
+      "ZECUSDT": 0,
+      "XRPUSDT": 0
+     },
+     "scale": 1,
+     "orders": [],
+     "skipped": [],
+     "cash": 9765.40860871546,
+     "positions": {},
+     "equityBefore": 9765.40860871546,
+     "equity": 9765.40860871546,
+     "peak": 10043.870090856337,
+     "drawdown": 0.027724520490799764,
+     "halted": false
+    },
+    "BENCH_5_MAIORES": {
+     "targetWeights": {
+      "BTCUSDT": 0.06706427504118014,
+      "ETHUSDT": 0.06706427504118014,
+      "SOLUSDT": 0.06706427504118014,
+      "ZECUSDT": 0.06706427504118014,
+      "XRPUSDT": 0.06706427504118014
+     },
+     "signals": {
+      "BTCUSDT": 1,
+      "ETHUSDT": 1,
+      "SOLUSDT": 1,
+      "ZECUSDT": 1,
+      "XRPUSDT": 1
+     },
+     "scale": 0.33532137520590066,
+     "orders": [
+      {
+       "symbol": "ETHUSDT",
+       "side": "SELL",
+       "requestedNotional": 21.139635311109032,
+       "qty": 0.014912323555817448,
+       "avgPrice": 1417.59,
+       "notional": 21.139560749491253,
+       "fee": 0.021139560749491252,
+       "mid": 1417.5949999999998,
+       "close": 1414.43,
+       "slipBps": 0.0352710047642787,
+       "delayBps": -22.37650502322304,
+       "feeBps": 10,
+       "totalBps": -12.34115509427723,
+       "filledAll": true
+      },
+      {
+       "symbol": "XRPUSDT",
+       "side": "SELL",
+       "requestedNotional": 14.875431246581797,
+       "qty": 19.832586156365306,
+       "avgPrice": 0.75,
+       "notional": 14.874439617273978,
+       "fee": 0.014874439617273978,
+       "mid": 0.75005,
+       "close": 0.7356,
+       "slipBps": 0.6666222251849142,
+       "delayBps": -196.43828167482278,
+       "feeBps": 10,
+       "totalBps": -185.75856443719368,
+       "filledAll": true
+      },
+      {
+       "symbol": "ZECUSDT",
+       "side": "SELL",
+       "requestedNotional": 36.31258397352656,
+       "qty": 0.04236037466435677,
+       "avgPrice": 857.0938238865464,
+       "notional": 36.30681550234032,
+       "fee": 0.03630681550234032,
+       "mid": 857.23,
+       "close": 913.9,
+       "slipBps": 1.5885598200441382,
+       "delayBps": 620.0897253528829,
+       "feeBps": 10,
+       "totalBps": 631.5797802106752,
+       "filledAll": true
+      }
+     ],
+     "skipped": [
+      {
+       "symbol": "BTCUSDT",
+       "reason": "MIN_NOTIONAL",
+       "requestedNotional": 5.426775151026732
+      },
+      {
+       "symbol": "SOLUSDT",
+       "reason": "MIN_NOTIONAL",
+       "requestedNotional": 5.467351559117674
+      }
+     ],
+     "cash": 5472.650332119774,
+     "positions": {
+      "BTCUSDT": 0.012320741813664068,
+      "ETHUSDT": 0.3895185193933529,
+      "SOLUSDT": 9.418763957968858,
+      "XRPUSDT": 736.1902613151391,
+      "ZECUSDT": 0.6441439351159199
+     },
+     "equityBefore": 8233.586438686765,
+     "equity": 8233.507283208783,
+     "peak": 10085.598623173853,
+     "drawdown": 0.18363722463726528,
+     "halted": false
+    }
+   },
+   "prevHash": "29947885f35db59d6bc2a76b117f91f9ddd6368e5d7099198556d13e0880c4f4",
+   "hash": "1cd20e771454da447ae482d2f5586be91e03f036ccd3227311e57652ebcea7ec"
   }
  ]
 }
